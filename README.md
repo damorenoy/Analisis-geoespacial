@@ -27,6 +27,8 @@ Analisis-geoespacial/
     ├── resultados_fundacion/     # figuras y tablas de ese análisis
     ├── analisis_el_paso_enso_mjo.ipynb  # el mismo ejercicio con El Paso (Cesar), la planta con la serie más larga (dic-2018)
     ├── resultados_el_paso/
+    ├── analisis_celsia_bolivar_enso_mjo.ipynb  # el mismo ejercicio con Celsia Solar Bolívar (8 MW, no despachada)
+    ├── resultados_celsia_bolivar/
     ├── requirements.txt
     └── mapas/                    # mapas de la presentación (sección 7 del notebook)
 ```
@@ -93,6 +95,15 @@ Así separa el efecto del clima del de las etapas de operación de la planta. Da
 | Serie completa y etapas de operación | Desviación por fase ENSO, sin etapa ni mes del año |
 | ![](desarrollo/resultados_el_paso/f5_mjo_recurso.png) | ![](desarrollo/resultados_el_paso/f6_mjo_planta.png) |
 | MJO y recurso solar en el sitio (2001-2026) | Desviaciones por fase MJO |
+
+### Celsia Solar Bolívar (Bolívar)
+
+`desarrollo/analisis_celsia_bolivar_enso_mjo.ipynb` usa la siguiente planta del Caribe con más datos (`2VJS`, desde nov-2018). Es pequeña (~8 MW) y no despachada: su generación programada viene en MW enteros y XM no publica su irradiancia, así que se compara con cuidado con las otras dos.
+
+| | |
+|---|---|
+| ![](desarrollo/resultados_celsia_bolivar/f1_serie_completa.png) | ![](desarrollo/resultados_celsia_bolivar/f6_mjo_planta.png) |
+| Serie completa y etapas de operación | Desviaciones por fase MJO |
 
 ## Mapas
 

@@ -1,0 +1,37 @@
+estacion,variable,fase,media,dias,p_valor
+Seca (dic–abr),ghi_%,Inactiva,-0.022,1287,0.58
+Seca (dic–abr),ghi_%,Fase 1,-0.828,222,0.345
+Seca (dic–abr),ghi_%,Fase 2,-0.308,273,0.646
+Seca (dic–abr),ghi_%,Fase 3,3.182,361,0.008
+Seca (dic–abr),ghi_%,Fase 4,1.937,302,0.079
+Seca (dic–abr),ghi_%,Fase 5,1.702,332,0.184
+Seca (dic–abr),ghi_%,Fase 6,-0.824,392,0.37
+Seca (dic–abr),ghi_%,Fase 7,-1.427,455,0.143
+Seca (dic–abr),ghi_%,Fase 8,-1.364,277,0.155
+Seca (dic–abr),lluvia_mm_dia,Inactiva,-0.013,1287,0.979
+Seca (dic–abr),lluvia_mm_dia,Fase 1,-0.147,222,0.714
+Seca (dic–abr),lluvia_mm_dia,Fase 2,2.187,273,0.0
+Seca (dic–abr),lluvia_mm_dia,Fase 3,-0.299,361,0.517
+Seca (dic–abr),lluvia_mm_dia,Fase 4,0.013,302,0.999
+Seca (dic–abr),lluvia_mm_dia,Fase 5,-0.763,332,0.106
+Seca (dic–abr),lluvia_mm_dia,Fase 6,-0.348,392,0.404
+Seca (dic–abr),lluvia_mm_dia,Fase 7,0.003,455,0.991
+Seca (dic–abr),lluvia_mm_dia,Fase 8,-0.273,277,0.542
+Lluviosa (may–nov),ghi_%,Inactiva,1.027,2147,0.007
+Lluviosa (may–nov),ghi_%,Fase 1,-5.074,607,0.0
+Lluviosa (may–nov),ghi_%,Fase 2,-2.485,583,0.024
+Lluviosa (may–nov),ghi_%,Fase 3,1.158,351,0.291
+Lluviosa (may–nov),ghi_%,Fase 4,5.949,392,0.0
+Lluviosa (may–nov),ghi_%,Fase 5,5.758,418,0.0
+Lluviosa (may–nov),ghi_%,Fase 6,1.157,368,0.291
+Lluviosa (may–nov),ghi_%,Fase 7,-2.99,290,0.03
+Lluviosa (may–nov),ghi_%,Fase 8,-7.761,392,0.0
+Lluviosa (may–nov),lluvia_mm_dia,Inactiva,-0.327,2148,0.141
+Lluviosa (may–nov),lluvia_mm_dia,Fase 1,2.014,607,0.004
+Lluviosa (may–nov),lluvia_mm_dia,Fase 2,0.468,584,0.393
+Lluviosa (may–nov),lluvia_mm_dia,Fase 3,0.801,351,0.205
+Lluviosa (may–nov),lluvia_mm_dia,Fase 4,-1.935,392,0.003
+Lluviosa (may–nov),lluvia_mm_dia,Fase 5,-1.563,418,0.012
+Lluviosa (may–nov),lluvia_mm_dia,Fase 6,-1.627,368,0.004
+Lluviosa (may–nov),lluvia_mm_dia,Fase 7,0.719,290,0.191
+Lluviosa (may–nov),lluvia_mm_dia,Fase 8,1.987,392,0.002

@@ -1,0 +1,13 @@
+componente,fase,puntos_%,p_valor,meses
+observado,El Niño,-1.337,0.245,23
+observado,Neutro,-0.028,0.974,34
+observado,La Niña,1.174,0.289,27
+por radiación (POWER),El Niño,2.643,0.01,23
+por radiación (POWER),Neutro,-1.348,0.132,34
+por radiación (POWER),La Niña,-0.553,0.705,27
+resto (POWER),El Niño,-3.98,0.016,23
+resto (POWER),Neutro,1.321,0.35,34
+resto (POWER),La Niña,1.727,0.178,27
+días > 15 %,El Niño,-4.846,0.0,23
+días > 15 %,Neutro,0.235,0.959,34
+días > 15 %,La Niña,3.832,0.013,27

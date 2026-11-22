@@ -1,0 +1,4 @@
+regimen,dias,sesgo_%,desv_media_%,desv_abs_media_%,dias_sup15_%,horas_sup15_%,anom_ghi_%,descripción
+R0 Sin programación,27.0,12.7,14.8,17.1,40.7,49.1,4.4,"nov-2018 a jul-2019: genera, pero casi no hay generación programada en XM"
+R1 Operación normal,1945.0,9.9,14.5,26.7,58.0,66.1,1.5,potencia máxima ~7.5-7.9 MW; lo programado (MW enteros) queda ~10-20 % por debajo
+R2 Potencia reducida,449.0,15.8,21.0,32.1,69.5,73.9,1.5,desde may-2025 la potencia máxima cae a ~4.5 MW (≈ 55 % de la capacidad)

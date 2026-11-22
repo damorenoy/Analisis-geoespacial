@@ -15,6 +15,7 @@ Archivos generados por `desarrollo/descarga_datos_v2.ipynb`.
 
 - `fundacion/xm_3HF5_<Métrica>_AAAA-MM.csv` — Gene, GeneProgDesp, GeneProgRedesp y DispoReal horarias de la planta Fundación para los meses que no cubre el notebook principal (2026), y `fundacion/power_diario_3HF5.csv` — NASA POWER diario en la planta desde 2001 (`analisis_fundacion_enso_mjo.ipynb`)
 - `el_paso/` — lo mismo para la planta El Paso (`EPFV`): meses de XM que no cubre el notebook principal (dic-2018 y 2026), NASA POWER diario e irradiancia `IrrGlobal` medida en la planta (XM, diaria); `fundacion/xm_irrglobal_3HF5.csv` es la de Fundación
+- `celsia_bolivar/` — lo mismo para Celsia Solar Bolívar (`2VJS`): meses de XM fuera del notebook principal (nov-dic 2018 y 2026) y NASA POWER diario (XM no publica su irradiancia)
 - `indices/oni.ascii.txt` — Oceanic Niño Index (NOAA CPC)
 - `MJO/rmm.74toRealtime.txt` — índice RMM de la MJO (Bureau of Meteorology, Australia)
 
