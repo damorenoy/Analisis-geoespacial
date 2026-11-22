@@ -23,6 +23,8 @@ Analisis-geoespacial/
 └── desarrollo/
     ├── descarga_datos_v2.ipynb          # descarga los datos, arma la tabla panel, mapas y desviaciones real vs. programada (XM)
     ├── descarga_estaciones_ideam.ipynb  # (aparte, lento) series de estaciones del IDEAM desde datos.gov.co
+    ├── analisis_fundacion_enso_mjo.ipynb  # planta Fundación (Caribe): desviaciones vs. El Niño / La Niña y la MJO
+    ├── resultados_fundacion/     # figuras y tablas de ese análisis
     ├── requirements.txt
     └── mapas/                    # mapas de la presentación (sección 7 del notebook)
 ```
@@ -59,6 +61,24 @@ Todas las fuentes son públicas y no requieren cuenta. Ver `datos/README.md`.
 
 La sección 8 de `descarga_datos_v2.ipynb` compara la generación real con la programada en el despacho, hora a hora, por día y por mes. Calcula el tamaño típico de la desviación, el sesgo, la mayor desviación y el % de periodos que pasan el 15 %, por planta, departamento, región natural y régimen de lluvias. Los mapas y gráficos quedan en `resultados/desviaciones/`.
 
+## Planta Fundación: desviaciones, ENSO y MJO
+
+`desarrollo/analisis_fundacion_enso_mjo.ipynb` toma la planta Fundación (Magdalena, código XM `3HF5`) desde el primer dato en XM (julio de 2023). Une la desviación real − programada con:
+- el ONI (El Niño / La Niña, NOAA CPC);
+- el índice RMM de la MJO (BoM);
+- 25 años de radiación y lluvia diarias de NASA POWER en el sitio.
+
+Así separa el efecto del clima del de las etapas de operación de la planta. Datos en `datos/crudos/fundacion`, `datos/crudos/indices` y `datos/crudos/MJO`.
+
+| | |
+|---|---|
+| ![](desarrollo/resultados_fundacion/f1_serie_completa.png) | ![](desarrollo/resultados_fundacion/f4_desviacion_vs_radiacion.png) |
+| Serie completa, etapas de operación y fases ENSO | La desviación diaria sigue a la radiación (r ≈ 0.7) |
+| ![](desarrollo/resultados_fundacion/f3_enso_recurso.png) | ![](desarrollo/resultados_fundacion/f5_mjo_recurso.png) |
+| ENSO y recurso solar en el sitio (2001-2026) | MJO y recurso solar en el sitio (2001-2026) |
+| ![](desarrollo/resultados_fundacion/f2_enso_planta.png) | ![](desarrollo/resultados_fundacion/f6_mjo_planta.png) |
+| Desviaciones por fase ENSO | Desviaciones por fase MJO |
+
 ## Mapas
 
 ![Resumen de los mapas](desarrollo/mapas/00_resumen_mapas.png)
@@ -76,4 +96,6 @@ La sección 8 de `descarga_datos_v2.ipynb` compara la generación real con la pr
 - Wilson, A. M., y Jetz, W. (2016). Remotely sensed high-resolution global cloud dynamics for predicting ecosystem and biodiversity distributions. *PLoS Biology*, 14(3), e1002415.
 - NASA Langley Research Center. Prediction Of Worldwide Energy Resources (POWER). https://power.larc.nasa.gov
 - XM S.A. E.S.P. Sinergox. https://sinergox.xm.com.co
+- NOAA Climate Prediction Center. Oceanic Niño Index (ONI). https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt
+- Wheeler, M. C., y Hendon, H. H. (2004). An all-season real-time multivariate MJO index: Development of an index for monitoring and prediction. *Monthly Weather Review*, 132(8), 1917-1932. Datos RMM: Bureau of Meteorology, http://www.bom.gov.au/climate/mjo/
 - IDEAM. Visualizador de información geográfica. https://visualizador.ideam.gov.co

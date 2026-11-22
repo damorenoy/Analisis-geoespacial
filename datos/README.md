@@ -13,6 +13,10 @@ Archivos generados por `desarrollo/descarga_datos_v2.ipynb`.
 - (notebook `descarga_estaciones_ideam.ipynb`) `ideam_precipitacion_diaria.csv`, `ideam_temperatura_diaria.csv`, `ideam_humedad_diaria.csv` — series diarias de las estaciones cercanas a las plantas
 - `earthenv_nubes/nubes_MM_colombia.tif`, `nubes_anual_colombia.tif` — frecuencia de nubes (valores × 100)
 
+- `fundacion/xm_3HF5_<Métrica>_AAAA-MM.csv` — Gene, GeneProgDesp, GeneProgRedesp y DispoReal horarias de la planta Fundación para los meses que no cubre el notebook principal (2026), y `fundacion/power_diario_3HF5.csv` — NASA POWER diario en la planta desde 2001 (`analisis_fundacion_enso_mjo.ipynb`)
+- `indices/oni.ascii.txt` — Oceanic Niño Index (NOAA CPC)
+- `MJO/rmm.74toRealtime.txt` — índice RMM de la MJO (Bureau of Meteorology, Australia)
+
 ## `procesados/`
 - `departamentos.gpkg`, `municipios.gpkg` — geoBoundaries
 - `regimen_pluviometrico_ideam.gpkg`, `zonas_radiacion_ideam.gpkg` — IDEAM

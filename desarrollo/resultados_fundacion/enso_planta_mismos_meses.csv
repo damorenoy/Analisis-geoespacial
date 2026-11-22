@@ -1,0 +1,6 @@
+periodo,fase,etapa,dias,sesgo_%,desv_media_%,desv_abs_media_%,dias_sup15_%,horas_sup15_%,anom_ghi_%
+may–sep 2025,Neutro,R2,151.0,-4.4,-4.3,15.7,42.4,60.4,0.1
+may–sep 2026,El Niño,"R2, R3",149.0,-7.6,-7.8,13.8,34.9,45.4,6.0
+oct–nov 2024,Neutro,R1,60.0,-22.4,-22.5,23.2,70.0,62.3,-3.9
+oct–nov 2025,La Niña,R2,61.0,-4.9,-4.6,16.6,49.2,65.0,-3.4
+oct–nov 2026,El Niño,R3,50.0,-10.2,-10.4,13.6,34.0,47.2,-5.6
