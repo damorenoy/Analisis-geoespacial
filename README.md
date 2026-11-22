@@ -25,6 +25,8 @@ Analisis-geoespacial/
     ├── descarga_estaciones_ideam.ipynb  # (aparte, lento) series de estaciones del IDEAM desde datos.gov.co
     ├── analisis_fundacion_enso_mjo.ipynb  # planta Fundación (Caribe): desviaciones vs. El Niño / La Niña y la MJO
     ├── resultados_fundacion/     # figuras y tablas de ese análisis
+    ├── analisis_el_paso_enso_mjo.ipynb  # el mismo ejercicio con El Paso (Cesar), la planta con la serie más larga (dic-2018)
+    ├── resultados_el_paso/
     ├── requirements.txt
     └── mapas/                    # mapas de la presentación (sección 7 del notebook)
 ```
@@ -78,6 +80,19 @@ Así separa el efecto del clima del de las etapas de operación de la planta. Da
 | ENSO y recurso solar en el sitio (2001-2026) | MJO y recurso solar en el sitio (2001-2026) |
 | ![](desarrollo/resultados_fundacion/f2_enso_planta.png) | ![](desarrollo/resultados_fundacion/f6_mjo_planta.png) |
 | Desviaciones por fase ENSO | Desviaciones por fase MJO |
+
+### El Paso (Cesar): la serie más larga
+
+`desarrollo/analisis_el_paso_enso_mjo.ipynb` repite el ejercicio con El Paso (`EPFV`, desde dic-2018). Es la planta solar despachada con más días de generación real y programada. Con ocho años de datos:
+- el efecto de ENSO se estima quitando la etapa de operación y el mes del año;
+- se usa la irradiancia medida en la planta que publica XM (`IrrGlobal`).
+
+| | |
+|---|---|
+| ![](desarrollo/resultados_el_paso/f1_serie_completa.png) | ![](desarrollo/resultados_el_paso/f2_enso_planta.png) |
+| Serie completa y etapas de operación | Desviación por fase ENSO, sin etapa ni mes del año |
+| ![](desarrollo/resultados_el_paso/f5_mjo_recurso.png) | ![](desarrollo/resultados_el_paso/f6_mjo_planta.png) |
+| MJO y recurso solar en el sitio (2001-2026) | Desviaciones por fase MJO |
 
 ## Mapas
 

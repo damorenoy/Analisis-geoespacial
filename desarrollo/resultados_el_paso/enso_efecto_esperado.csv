@@ -1,0 +1,9 @@
+trimestre,fase,anom_ghi_vs_neutro_%,efecto_esperado_sesgo_pp
+DEF,El Niño,2.24,1.6
+DEF,La Niña,1.36,0.97
+MAM,El Niño,0.63,0.45
+MAM,La Niña,-1.3,-0.93
+JJA,El Niño,2.24,1.6
+JJA,La Niña,-7.76,-5.53
+SON,El Niño,3.76,2.68
+SON,La Niña,-2.63,-1.88

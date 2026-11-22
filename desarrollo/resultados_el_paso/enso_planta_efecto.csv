@@ -1,0 +1,22 @@
+componente,fase,puntos_%,p_valor,meses
+observado,El Niño,-0.389,0.577,27
+observado,Neutro,-0.244,0.644,37
+observado,La Niña,0.697,0.363,28
+por radiación (POWER),El Niño,1.608,0.0,27
+por radiación (POWER),Neutro,-0.753,0.052,37
+por radiación (POWER),La Niña,-0.555,0.275,28
+resto (POWER),El Niño,-1.997,0.017,27
+resto (POWER),Neutro,0.509,0.474,37
+resto (POWER),La Niña,1.253,0.043,28
+días > 15 %,El Niño,-1.388,0.431,27
+días > 15 %,Neutro,1.638,0.107,37
+días > 15 %,La Niña,-0.827,0.578,28
+observado desde 2021,El Niño,-0.809,0.514,17
+observado desde 2021,Neutro,0.106,0.927,27
+observado desde 2021,La Niña,0.495,0.596,22
+por radiación (planta XM),El Niño,0.283,0.625,17
+por radiación (planta XM),Neutro,0.148,0.86,27
+por radiación (planta XM),La Niña,-0.4,0.421,22
+resto (planta XM),El Niño,-1.091,0.28,17
+resto (planta XM),Neutro,-0.042,0.909,27
+resto (planta XM),La Niña,0.895,0.207,22

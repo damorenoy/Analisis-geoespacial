@@ -1,0 +1,13 @@
+regimen,fase,dias,sesgo_%,desv_media_%,desv_abs_media_%,dias_sup15_%,horas_sup15_%,anom_ghi_%
+R0 Energización,El Niño,68.0,-9.9,-4.2,42.3,75.0,72.5,6.0
+R1 Operación inicial,El Niño,299.0,-5.0,-4.4,14.5,39.1,52.8,0.6
+R1 Operación inicial,La Niña,237.0,-6.7,-4.2,15.0,29.5,49.1,2.4
+R1 Operación inicial,Neutro,302.0,-7.2,-6.3,16.8,45.4,58.8,0.6
+R2 Programación baja,La Niña,180.0,13.5,14.9,22.2,58.3,66.3,1.2
+R2 Programación baja,Neutro,61.0,9.8,12.4,19.6,39.3,63.3,0.4
+R3 Programación alta,El Niño,328.0,-9.5,-9.2,14.8,36.0,52.5,0.9
+R3 Programación alta,La Niña,332.0,-7.7,-7.5,16.2,35.8,61.0,-3.8
+R3 Programación alta,Neutro,354.0,-10.0,-8.7,17.3,43.5,63.1,-1.7
+R4 Programación ajustada,El Niño,200.0,-5.6,-6.0,14.2,32.5,55.4,6.0
+R4 Programación ajustada,La Niña,90.0,-4.0,-3.4,17.3,50.0,62.4,-3.6
+R4 Programación ajustada,Neutro,388.0,-2.6,-2.3,12.9,33.0,57.8,-2.6
