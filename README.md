@@ -29,6 +29,8 @@ Analisis-geoespacial/
     ├── resultados_el_paso/
     ├── analisis_celsia_bolivar_enso_mjo.ipynb  # el mismo ejercicio con Celsia Solar Bolívar (8 MW, no despachada)
     ├── resultados_celsia_bolivar/
+    ├── mjo_mapa_plantas.ipynb    # MJO y desviaciones en todas las plantas de Colombia: mapas por fase y por región
+    ├── resultados_mjo_colombia/
     ├── requirements.txt
     └── mapas/                    # mapas de la presentación (sección 7 del notebook)
 ```
@@ -104,6 +106,19 @@ Así separa el efecto del clima del de las etapas de operación de la planta. Da
 |---|---|
 | ![](desarrollo/resultados_celsia_bolivar/f1_serie_completa.png) | ![](desarrollo/resultados_celsia_bolivar/f6_mjo_planta.png) |
 | Serie completa y etapas de operación | Desviaciones por fase MJO |
+
+### MJO en todas las plantas de Colombia
+
+`desarrollo/mjo_mapa_plantas.ipynb` aplica el mismo método a las 91 plantas con al menos un año de datos (2019-2025):
+- se usa la anomalía intraestacional de la desviación diaria;
+- la MJO cuenta como activa solo con amplitud RMM ≥ 1.
+
+Muestra un mapa de Colombia por fase y un resumen por región.
+
+| | |
+|---|---|
+| ![](desarrollo/resultados_mjo_colombia/m1_mjo_desviacion_fases.png) | ![](desarrollo/resultados_mjo_colombia/m4_mjo_regiones.png) |
+| Anomalía de la desviación por fase MJO | Por región y temporada |
 
 ## Mapas
 

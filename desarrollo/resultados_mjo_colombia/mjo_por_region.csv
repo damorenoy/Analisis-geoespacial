@@ -1,0 +1,271 @@
+fase,media,dias,p_valor,region,variable,estacion,plantas
+Inactiva,0.6505104811208988,847,0.318,Caribe,desviacion_pp,Todo el año,25
+Fase 1,-0.3073895378384437,235,0.74,Caribe,desviacion_pp,Todo el año,25
+Fase 2,-2.080800701934961,228,0.1,Caribe,desviacion_pp,Todo el año,25
+Fase 3,1.3368969786285565,214,0.355,Caribe,desviacion_pp,Todo el año,25
+Fase 4,2.761503406619664,215,0.044,Caribe,desviacion_pp,Todo el año,25
+Fase 5,2.4829824044895403,209,0.093,Caribe,desviacion_pp,Todo el año,25
+Fase 6,-0.4851443129693169,197,0.702,Caribe,desviacion_pp,Todo el año,25
+Fase 7,-1.7683216601839813,216,0.142,Caribe,desviacion_pp,Todo el año,25
+Fase 8,-4.270594734607162,167,0.008,Caribe,desviacion_pp,Todo el año,25
+Inactiva,-0.9642767087246373,847,0.246,Caribe,dias_sup15_pp,Todo el año,25
+Fase 1,-0.03464590537737621,235,0.899,Caribe,dias_sup15_pp,Todo el año,25
+Fase 2,3.2783963613398694,228,0.158,Caribe,dias_sup15_pp,Todo el año,25
+Fase 3,-2.470674376429214,214,0.253,Caribe,dias_sup15_pp,Todo el año,25
+Fase 4,-3.6852492182376233,215,0.075,Caribe,dias_sup15_pp,Todo el año,25
+Fase 5,-1.9478566501356622,209,0.396,Caribe,dias_sup15_pp,Todo el año,25
+Fase 6,1.6160475150233693,197,0.589,Caribe,dias_sup15_pp,Todo el año,25
+Fase 7,5.326601640866998,216,0.026,Caribe,dias_sup15_pp,Todo el año,25
+Fase 8,5.395561414010213,167,0.039,Caribe,dias_sup15_pp,Todo el año,25
+Inactiva,1.8366821469842578,571,0.194,Andina,desviacion_pp,Todo el año,23
+Fase 1,-2.9330967174608795,133,0.141,Andina,desviacion_pp,Todo el año,23
+Fase 2,-2.3846439718594543,106,0.248,Andina,desviacion_pp,Todo el año,23
+Fase 3,1.32618975283809,138,0.625,Andina,desviacion_pp,Todo el año,23
+Fase 4,3.4828562309547935,122,0.127,Andina,desviacion_pp,Todo el año,23
+Fase 5,0.31654031479753714,107,0.999,Andina,desviacion_pp,Todo el año,23
+Fase 6,-2.124470836534595,126,0.361,Andina,desviacion_pp,Todo el año,23
+Fase 7,-4.079724633905249,144,0.065,Andina,desviacion_pp,Todo el año,23
+Fase 8,2.1832181458402027,97,0.441,Andina,desviacion_pp,Todo el año,23
+Inactiva,-0.5537307476499969,571,0.558,Andina,dias_sup15_pp,Todo el año,23
+Fase 1,2.502307436786194,133,0.268,Andina,dias_sup15_pp,Todo el año,23
+Fase 2,-2.9467504779680276,106,0.164,Andina,dias_sup15_pp,Todo el año,23
+Fase 3,0.333565419739072,138,0.914,Andina,dias_sup15_pp,Todo el año,23
+Fase 4,2.294393589062605,122,0.338,Andina,dias_sup15_pp,Todo el año,23
+Fase 5,-2.5576381732791535,107,0.297,Andina,dias_sup15_pp,Todo el año,23
+Fase 6,-1.1829416633999734,126,0.641,Andina,dias_sup15_pp,Todo el año,23
+Fase 7,3.0351825672760846,144,0.188,Andina,dias_sup15_pp,Todo el año,23
+Fase 8,0.7041302799505372,97,0.764,Andina,dias_sup15_pp,Todo el año,23
+Inactiva,1.9040320152737022,592,0.721,Pacífica,desviacion_pp,Todo el año,8
+Fase 1,-0.9539135029818371,147,0.432,Pacífica,desviacion_pp,Todo el año,8
+Fase 2,-4.437404682326963,142,0.072,Pacífica,desviacion_pp,Todo el año,8
+Fase 3,5.736012405475458,161,0.158,Pacífica,desviacion_pp,Todo el año,8
+Fase 4,5.378550198389674,160,0.205,Pacífica,desviacion_pp,Todo el año,8
+Fase 5,5.133407026000524,139,0.252,Pacífica,desviacion_pp,Todo el año,8
+Fase 6,1.6983399375422776,134,0.935,Pacífica,desviacion_pp,Todo el año,8
+Fase 7,-5.502113486730475,137,0.047,Pacífica,desviacion_pp,Todo el año,8
+Fase 8,-0.9701636599239524,88,0.617,Pacífica,desviacion_pp,Todo el año,8
+Inactiva,-1.286779940985702,592,0.05,Pacífica,dias_sup15_pp,Todo el año,8
+Fase 1,4.114777899909008,147,0.255,Pacífica,dias_sup15_pp,Todo el año,8
+Fase 2,7.886725676802787,142,0.013,Pacífica,dias_sup15_pp,Todo el año,8
+Fase 3,-2.757878997350981,161,0.224,Pacífica,dias_sup15_pp,Todo el año,8
+Fase 4,-5.1104659602871525,160,0.022,Pacífica,dias_sup15_pp,Todo el año,8
+Fase 5,2.1337438869864056,139,0.732,Pacífica,dias_sup15_pp,Todo el año,8
+Fase 6,6.144219116815733,134,0.094,Pacífica,dias_sup15_pp,Todo el año,8
+Fase 7,3.6057863960892065,137,0.366,Pacífica,dias_sup15_pp,Todo el año,8
+Fase 8,5.0693097967031076,88,0.279,Pacífica,dias_sup15_pp,Todo el año,8
+Inactiva,0.489406753800305,525,0.601,Orinoquía,desviacion_pp,Todo el año,6
+Fase 1,-1.7197699924538776,132,0.615,Orinoquía,desviacion_pp,Todo el año,6
+Fase 2,-3.334050971951891,102,0.258,Orinoquía,desviacion_pp,Todo el año,6
+Fase 3,6.938606279787745,119,0.031,Orinoquía,desviacion_pp,Todo el año,6
+Fase 4,-1.233401958777953,105,0.808,Orinoquía,desviacion_pp,Todo el año,6
+Fase 5,-3.3275188529741535,101,0.404,Orinoquía,desviacion_pp,Todo el año,6
+Fase 6,-3.568087181867335,108,0.376,Orinoquía,desviacion_pp,Todo el año,6
+Fase 7,-3.4646962406835975,118,0.312,Orinoquía,desviacion_pp,Todo el año,6
+Fase 8,3.1192829656158905,93,0.354,Orinoquía,desviacion_pp,Todo el año,6
+Inactiva,0.2013696101819883,525,0.914,Orinoquía,dias_sup15_pp,Todo el año,6
+Fase 1,-3.408662292603254,132,0.292,Orinoquía,dias_sup15_pp,Todo el año,6
+Fase 2,-4.198629339427196,102,0.193,Orinoquía,dias_sup15_pp,Todo el año,6
+Fase 3,-1.2353603287658554,119,0.68,Orinoquía,dias_sup15_pp,Todo el año,6
+Fase 4,-3.9938906800860283,105,0.232,Orinoquía,dias_sup15_pp,Todo el año,6
+Fase 5,-0.8411455807078119,101,0.765,Orinoquía,dias_sup15_pp,Todo el año,6
+Fase 6,6.590999096582755,108,0.08,Orinoquía,dias_sup15_pp,Todo el año,6
+Fase 7,2.6488010105647493,118,0.438,Orinoquía,dias_sup15_pp,Todo el año,6
+Fase 8,5.578854634732211,93,0.155,Orinoquía,dias_sup15_pp,Todo el año,6
+Inactiva,0.7124318988285542,847,0.43,Colombia,desviacion_pp,Todo el año,91
+Fase 1,-0.9551649575781089,235,0.322,Colombia,desviacion_pp,Todo el año,91
+Fase 2,-2.7719576505224675,228,0.03,Colombia,desviacion_pp,Todo el año,91
+Fase 3,2.7358721610202656,214,0.048,Colombia,desviacion_pp,Todo el año,91
+Fase 4,3.798625154237719,215,0.009,Colombia,desviacion_pp,Todo el año,91
+Fase 5,2.476444882034623,210,0.116,Colombia,desviacion_pp,Todo el año,91
+Fase 6,-0.5554617653512768,197,0.57,Colombia,desviacion_pp,Todo el año,91
+Fase 7,-2.9489371789463936,216,0.015,Colombia,desviacion_pp,Todo el año,91
+Fase 8,-1.9590752100153646,167,0.174,Colombia,desviacion_pp,Todo el año,91
+Inactiva,-0.900608785551868,847,0.105,Colombia,dias_sup15_pp,Todo el año,91
+Fase 1,0.4578928493311762,235,0.998,Colombia,dias_sup15_pp,Todo el año,91
+Fase 2,3.56462762053099,228,0.094,Colombia,dias_sup15_pp,Todo el año,91
+Fase 3,-3.0278861473847325,214,0.07,Colombia,dias_sup15_pp,Todo el año,91
+Fase 4,-2.9932675368599084,215,0.07,Colombia,dias_sup15_pp,Todo el año,91
+Fase 5,-0.7124365789904175,210,0.547,Colombia,dias_sup15_pp,Todo el año,91
+Fase 6,2.771500538478807,197,0.267,Colombia,dias_sup15_pp,Todo el año,91
+Fase 7,5.880283559931725,216,0.007,Colombia,dias_sup15_pp,Todo el año,91
+Fase 8,4.37101395065028,167,0.075,Colombia,dias_sup15_pp,Todo el año,91
+Inactiva,1.570342124092841,316,0.601,Caribe,desviacion_pp,dic–abr,25
+Fase 1,1.3333644683822583,69,0.928,Caribe,desviacion_pp,dic–abr,25
+Fase 2,0.4461688154761214,60,0.749,Caribe,desviacion_pp,dic–abr,25
+Fase 3,1.9750412601603824,106,0.673,Caribe,desviacion_pp,dic–abr,25
+Fase 4,5.070706214656659,90,0.053,Caribe,desviacion_pp,dic–abr,25
+Fase 5,-0.11600384631918895,80,0.537,Caribe,desviacion_pp,dic–abr,25
+Fase 6,-1.8020985077092924,103,0.138,Caribe,desviacion_pp,dic–abr,25
+Fase 7,-0.14168726230410883,150,0.51,Caribe,desviacion_pp,dic–abr,25
+Fase 8,1.584853822672476,59,0.835,Caribe,desviacion_pp,dic–abr,25
+Inactiva,-3.7329568012498897,316,0.586,Caribe,dias_sup15_pp,dic–abr,25
+Fase 1,-2.3991393451793956,69,0.874,Caribe,dias_sup15_pp,dic–abr,25
+Fase 2,-5.082594483762618,60,0.498,Caribe,dias_sup15_pp,dic–abr,25
+Fase 3,-2.8830051866731776,106,1.0,Caribe,dias_sup15_pp,dic–abr,25
+Fase 4,-8.344486600273635,90,0.121,Caribe,dias_sup15_pp,dic–abr,25
+Fase 5,-5.738418659761546,80,0.467,Caribe,dias_sup15_pp,dic–abr,25
+Fase 6,-3.561531314607699,103,0.922,Caribe,dias_sup15_pp,dic–abr,25
+Fase 7,2.398755607166116,150,0.24,Caribe,dias_sup15_pp,dic–abr,25
+Fase 8,3.6632692242038996,59,0.12,Caribe,dias_sup15_pp,dic–abr,25
+Inactiva,4.695203685323011,200,0.235,Andina,desviacion_pp,dic–abr,23
+Fase 1,1.163498782586542,49,0.873,Andina,desviacion_pp,dic–abr,23
+Fase 2,-1.2351623849074778,32,0.544,Andina,desviacion_pp,dic–abr,23
+Fase 3,1.9998439267668897,70,0.941,Andina,desviacion_pp,dic–abr,23
+Fase 4,5.5238552342163025,51,0.384,Andina,desviacion_pp,dic–abr,23
+Fase 5,2.4203178589401015,44,0.908,Andina,desviacion_pp,dic–abr,23
+Fase 6,-4.550210345685683,52,0.247,Andina,desviacion_pp,dic–abr,23
+Fase 7,-3.3471848897366283,101,0.306,Andina,desviacion_pp,dic–abr,23
+Fase 8,6.995532362876677,37,0.324,Andina,desviacion_pp,dic–abr,23
+Inactiva,2.8319630966260307,200,0.141,Andina,dias_sup15_pp,dic–abr,23
+Fase 1,0.971370874376866,49,0.852,Andina,dias_sup15_pp,dic–abr,23
+Fase 2,-1.041440041637058,32,0.649,Andina,dias_sup15_pp,dic–abr,23
+Fase 3,-0.5151638007954064,70,0.76,Andina,dias_sup15_pp,dic–abr,23
+Fase 4,0.10149642317185897,51,0.884,Andina,dias_sup15_pp,dic–abr,23
+Fase 5,-1.0936934835455716,44,0.671,Andina,dias_sup15_pp,dic–abr,23
+Fase 6,-5.815534861320254,52,0.097,Andina,dias_sup15_pp,dic–abr,23
+Fase 7,1.811890174238961,101,0.77,Andina,dias_sup15_pp,dic–abr,23
+Fase 8,-0.13592639552166982,37,0.881,Andina,dias_sup15_pp,dic–abr,23
+Inactiva,4.8651154220389,208,0.31,Pacífica,desviacion_pp,dic–abr,8
+Fase 1,0.2714642065617158,52,0.542,Pacífica,desviacion_pp,dic–abr,8
+Fase 2,-7.561719631932203,37,0.063,Pacífica,desviacion_pp,dic–abr,8
+Fase 3,4.797193607243119,80,0.676,Pacífica,desviacion_pp,dic–abr,8
+Fase 4,3.8230725597690527,70,0.86,Pacífica,desviacion_pp,dic–abr,8
+Fase 5,10.009216812879606,60,0.174,Pacífica,desviacion_pp,dic–abr,8
+Fase 6,7.073463387292564,75,0.409,Pacífica,desviacion_pp,dic–abr,8
+Fase 7,-3.294650675335986,99,0.243,Pacífica,desviacion_pp,dic–abr,8
+Fase 8,-6.477905006984741,28,0.132,Pacífica,desviacion_pp,dic–abr,8
+Inactiva,0.2514838110185235,208,0.656,Pacífica,dias_sup15_pp,dic–abr,8
+Fase 1,1.9679667831410166,52,0.478,Pacífica,dias_sup15_pp,dic–abr,8
+Fase 2,-0.1969241225296274,37,0.954,Pacífica,dias_sup15_pp,dic–abr,8
+Fase 3,-6.237551664653756,80,0.2,Pacífica,dias_sup15_pp,dic–abr,8
+Fase 4,-6.888032256887655,70,0.163,Pacífica,dias_sup15_pp,dic–abr,8
+Fase 5,-0.14821604698907923,60,0.918,Pacífica,dias_sup15_pp,dic–abr,8
+Fase 6,6.933330122442426,75,0.108,Pacífica,dias_sup15_pp,dic–abr,8
+Fase 7,0.11221473229620761,99,0.861,Pacífica,dias_sup15_pp,dic–abr,8
+Fase 8,-2.2777915681248224,28,0.734,Pacífica,dias_sup15_pp,dic–abr,8
+Inactiva,0.534786482731599,178,0.336,Orinoquía,desviacion_pp,dic–abr,6
+Fase 1,-6.343675246040137,49,0.27,Orinoquía,desviacion_pp,dic–abr,6
+Fase 2,-1.7976705502658585,29,0.903,Orinoquía,desviacion_pp,dic–abr,6
+Fase 3,5.32111747397095,56,0.16,Orinoquía,desviacion_pp,dic–abr,6
+Fase 4,-3.2351812225621734,48,0.686,Orinoquía,desviacion_pp,dic–abr,6
+Fase 5,-1.2570388480046681,43,0.929,Orinoquía,desviacion_pp,dic–abr,6
+Fase 6,-1.5225172425485436,37,0.998,Orinoquía,desviacion_pp,dic–abr,6
+Fase 7,-6.025335455101163,75,0.358,Orinoquía,desviacion_pp,dic–abr,6
+Fase 8,-2.8107544178689348,33,0.78,Orinoquía,desviacion_pp,dic–abr,6
+Inactiva,-1.484869511685325,178,0.581,Orinoquía,dias_sup15_pp,dic–abr,6
+Fase 1,-4.410740782363272,49,0.787,Orinoquía,dias_sup15_pp,dic–abr,6
+Fase 2,-15.748845445052227,29,0.036,Orinoquía,dias_sup15_pp,dic–abr,6
+Fase 3,-5.414502892744585,56,0.612,Orinoquía,dias_sup15_pp,dic–abr,6
+Fase 4,-14.288032040229695,48,0.051,Orinoquía,dias_sup15_pp,dic–abr,6
+Fase 5,-5.845432138747878,43,0.581,Orinoquía,dias_sup15_pp,dic–abr,6
+Fase 6,12.986651451197714,37,0.027,Orinoquía,dias_sup15_pp,dic–abr,6
+Fase 7,-2.810606339404443,75,0.963,Orinoquía,dias_sup15_pp,dic–abr,6
+Fase 8,13.052656649384321,33,0.025,Orinoquía,dias_sup15_pp,dic–abr,6
+Inactiva,2.290940602915027,316,0.179,Colombia,desviacion_pp,dic–abr,91
+Fase 1,0.5684213973338219,69,0.808,Colombia,desviacion_pp,dic–abr,91
+Fase 2,-2.0576496386708447,60,0.18,Colombia,desviacion_pp,dic–abr,91
+Fase 3,2.029143701048048,106,0.62,Colombia,desviacion_pp,dic–abr,91
+Fase 4,5.293450469519641,90,0.042,Colombia,desviacion_pp,dic–abr,91
+Fase 5,2.131587000126131,81,0.654,Colombia,desviacion_pp,dic–abr,91
+Fase 6,-1.2748549407022187,103,0.296,Colombia,desviacion_pp,dic–abr,91
+Fase 7,-2.1470509777250157,150,0.187,Colombia,desviacion_pp,dic–abr,91
+Fase 8,0.4485132381784196,59,0.826,Colombia,desviacion_pp,dic–abr,91
+Inactiva,-2.0856992292696,316,0.745,Colombia,dias_sup15_pp,dic–abr,91
+Fase 1,-2.8374158531531233,69,0.785,Colombia,dias_sup15_pp,dic–abr,91
+Fase 2,-3.7696444701523193,60,0.438,Colombia,dias_sup15_pp,dic–abr,91
+Fase 3,-3.081592565109866,106,0.636,Colombia,dias_sup15_pp,dic–abr,91
+Fase 4,-6.8122937766988345,90,0.098,Colombia,dias_sup15_pp,dic–abr,91
+Fase 5,-2.7856668455327602,81,0.728,Colombia,dias_sup15_pp,dic–abr,91
+Fase 6,-0.2716007316128542,103,0.638,Colombia,dias_sup15_pp,dic–abr,91
+Fase 7,2.5839817488264485,150,0.25,Colombia,dias_sup15_pp,dic–abr,91
+Fase 8,3.561817345263116,59,0.136,Colombia,dias_sup15_pp,dic–abr,91
+Inactiva,0.10311537908863126,531,0.349,Caribe,desviacion_pp,may–nov,25
+Fase 1,-0.9893896970506632,166,0.861,Caribe,desviacion_pp,may–nov,25
+Fase 2,-2.983289815296063,168,0.178,Caribe,desviacion_pp,may–nov,25
+Fase 3,0.7105701837917633,108,0.464,Caribe,desviacion_pp,may–nov,25
+Fase 4,1.0988773848330289,125,0.394,Caribe,desviacion_pp,may–nov,25
+Fase 5,4.094756823595729,129,0.02,Caribe,desviacion_pp,may–nov,25
+Fase 6,0.9579012408415083,94,0.377,Caribe,desviacion_pp,may–nov,25
+Fase 7,-5.465218019001873,66,0.027,Caribe,desviacion_pp,may–nov,25
+Fase 8,-7.46940459460252,108,0.001,Caribe,desviacion_pp,may–nov,25
+Inactiva,0.6833747211020673,531,0.171,Caribe,dias_sup15_pp,may–nov,25
+Fase 1,0.9481857051427407,166,0.534,Caribe,dias_sup15_pp,may–nov,25
+Fase 2,6.264464520305042,168,0.16,Caribe,dias_sup15_pp,may–nov,25
+Fase 3,-2.0659793219305063,108,0.085,Caribe,dias_sup15_pp,may–nov,25
+Fase 4,-0.33059830317169153,125,0.349,Caribe,dias_sup15_pp,may–nov,25
+Fase 5,0.4028794798648858,129,0.48,Caribe,dias_sup15_pp,may–nov,25
+Fase 6,7.289351977278691,94,0.115,Caribe,dias_sup15_pp,may–nov,25
+Fase 7,11.980797172005367,66,0.01,Caribe,dias_sup15_pp,may–nov,25
+Fase 8,6.3419062214044,108,0.203,Caribe,dias_sup15_pp,may–nov,25
+Inactiva,0.2957001856156572,371,0.298,Andina,desviacion_pp,may–nov,23
+Fase 1,-5.322777425821875,84,0.065,Andina,desviacion_pp,may–nov,23
+Fase 2,-2.881717090541392,74,0.394,Andina,desviacion_pp,may–nov,23
+Fase 3,0.6327222208525606,68,0.522,Andina,desviacion_pp,may–nov,23
+Fase 4,2.0167865243866703,71,0.198,Andina,desviacion_pp,may–nov,23
+Fase 5,-1.1527646366671125,63,0.897,Andina,desviacion_pp,may–nov,23
+Fase 6,-0.41989712740139823,74,0.901,Andina,desviacion_pp,may–nov,23
+Fase 7,-5.800341242301312,43,0.075,Andina,desviacion_pp,may–nov,23
+Fase 8,-0.7843756213322898,60,0.923,Andina,desviacion_pp,may–nov,23
+Inactiva,-2.3789026313567483,371,0.145,Andina,dias_sup15_pp,may–nov,23
+Fase 1,3.3953537648583048,84,0.277,Andina,dias_sup15_pp,may–nov,23
+Fase 2,-3.7706685044895263,74,0.231,Andina,dias_sup15_pp,may–nov,23
+Fase 3,1.2072572644069175,68,0.62,Andina,dias_sup15_pp,may–nov,23
+Fase 4,3.8695732434348327,71,0.166,Andina,dias_sup15_pp,may–nov,23
+Fase 5,-3.5800757343629286,63,0.278,Andina,dias_sup15_pp,may–nov,23
+Fase 6,2.0723940973007573,74,0.464,Andina,dias_sup15_pp,may–nov,23
+Fase 7,5.90849725789816,43,0.039,Andina,dias_sup15_pp,may–nov,23
+Fase 8,1.2221652298250654,60,0.61,Andina,dias_sup15_pp,may–nov,23
+Inactiva,0.3001118366092193,384,0.992,Pacífica,desviacion_pp,may–nov,8
+Fase 1,-1.624646565047782,95,0.68,Pacífica,desviacion_pp,may–nov,8
+Fase 2,-3.3364556048470164,105,0.403,Pacífica,desviacion_pp,may–nov,8
+Fase 3,6.663240848174063,81,0.122,Pacífica,desviacion_pp,may–nov,8
+Fase 4,6.588366139539044,90,0.123,Pacífica,desviacion_pp,may–nov,8
+Fase 5,1.4302603524214739,79,0.754,Pacífica,desviacion_pp,may–nov,8
+Fase 6,-5.134444108750453,59,0.197,Pacífica,desviacion_pp,may–nov,8
+Fase 7,-11.253135021679293,38,0.017,Pacífica,desviacion_pp,may–nov,8
+Fase 8,1.6001156353710817,60,0.713,Pacífica,desviacion_pp,may–nov,8
+Inactiva,-2.120006139987991,384,0.007,Pacífica,dias_sup15_pp,may–nov,8
+Fase 1,5.28987451119254,95,0.448,Pacífica,dias_sup15_pp,may–nov,8
+Fase 2,10.735249891805639,105,0.03,Pacífica,dias_sup15_pp,may–nov,8
+Fase 3,0.6788347481332423,81,0.713,Pacífica,dias_sup15_pp,may–nov,8
+Fase 4,-3.7279143962645382,90,0.119,Pacífica,dias_sup15_pp,may–nov,8
+Fase 5,3.866878014056393,79,0.677,Pacífica,dias_sup15_pp,may–nov,8
+Fase 6,5.141111906273323,59,0.506,Pacífica,dias_sup15_pp,may–nov,8
+Fase 7,12.707459941234125,38,0.022,Pacífica,dias_sup15_pp,may–nov,8
+Fase 8,8.497957100289476,60,0.176,Pacífica,dias_sup15_pp,may–nov,8
+Inactiva,0.4661283914090366,347,0.989,Orinoquía,desviacion_pp,may–nov,6
+Fase 1,1.0100053982175285,83,0.895,Orinoquía,desviacion_pp,may–nov,6
+Fase 2,-3.9443938791970266,73,0.265,Orinoquía,desviacion_pp,may–nov,6
+Fase 3,8.376374107180443,63,0.066,Orinoquía,desviacion_pp,may–nov,6
+Fase 4,0.45230689493507437,57,0.949,Orinoquía,desviacion_pp,may–nov,6
+Fase 5,-4.862529891141185,58,0.298,Orinoquía,desviacion_pp,may–nov,6
+Fase 6,-4.634088417850367,71,0.307,Orinoquía,desviacion_pp,may–nov,6
+Fase 7,1.0015349472540198,43,0.892,Orinoquía,desviacion_pp,may–nov,6
+Fase 8,6.380803526532546,60,0.223,Orinoquía,desviacion_pp,may–nov,6
+Inactiva,1.0663568254338092,347,0.613,Orinoquía,dias_sup15_pp,may–nov,6
+Fase 1,-2.8170737866003512,83,0.209,Orinoquía,dias_sup15_pp,may–nov,6
+Fase 2,0.38981267513617596,73,0.711,Orinoquía,dias_sup15_pp,may–nov,6
+Fase 3,2.4794330614374593,63,0.872,Orinoquía,dias_sup15_pp,may–nov,6
+Fase 4,4.674859938982326,57,0.454,Orinoquía,dias_sup15_pp,may–nov,6
+Fase 5,2.8689289364598225,58,0.86,Orinoquía,dias_sup15_pp,may–nov,6
+Fase 6,3.258053503332712,71,0.747,Orinoquía,dias_sup15_pp,may–nov,6
+Fase 7,12.171023132604033,43,0.023,Orinoquía,dias_sup15_pp,may–nov,6
+Fase 8,1.4682635266735506,60,0.893,Orinoquía,dias_sup15_pp,may–nov,6
+Inactiva,-0.2269442791212114,531,0.896,Colombia,desviacion_pp,may–nov,91
+Fase 1,-1.5884629002824642,166,0.436,Colombia,desviacion_pp,may–nov,91
+Fase 2,-3.0270676547551907,168,0.086,Colombia,desviacion_pp,may–nov,91
+Fase 3,3.429513056918924,108,0.035,Colombia,desviacion_pp,may–nov,91
+Fase 4,2.7223509272347397,125,0.099,Colombia,desviacion_pp,may–nov,91
+Fase 5,2.6929835520701872,129,0.107,Colombia,desviacion_pp,may–nov,91
+Fase 6,0.23280947998007506,94,0.772,Colombia,desviacion_pp,may–nov,91
+Fase 7,-4.771405818085888,66,0.026,Colombia,desviacion_pp,may–nov,91
+Fase 8,-3.2743318622693773,108,0.142,Colombia,desviacion_pp,may–nov,91
+Inactiva,-0.1953572220588299,531,0.049,Colombia,dias_sup15_pp,may–nov,91
+Fase 1,1.8276295991589875,166,0.898,Colombia,dias_sup15_pp,may–nov,91
+Fase 2,6.184010510060746,168,0.079,Colombia,dias_sup15_pp,may–nov,91
+Fase 3,-2.975174292950801,108,0.03,Colombia,dias_sup15_pp,may–nov,91
+Fase 4,-0.24356864417587734,125,0.353,Colombia,dias_sup15_pp,may–nov,91
+Fase 5,0.5893591697687274,129,0.562,Colombia,dias_sup15_pp,may–nov,91
+Fase 6,6.105962568472862,94,0.133,Colombia,dias_sup15_pp,may–nov,91
+Fase 7,13.371878585171002,66,0.0,Colombia,dias_sup15_pp,may–nov,91
+Fase 8,4.813075059148821,108,0.289,Colombia,dias_sup15_pp,may–nov,91
